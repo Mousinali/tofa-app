@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --primary-color: #ffb60d;
+  --secondary-color: #f39421;
+  --white-color: #ffffff;
+}
+
+*,
+html {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+.primary-color {
+  color: var(--primary-color);
+}
+
+/* Custom Pill Dots Styling */
+.slick-dots {
+  bottom: -20px;
+  display: flex !important;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.slick-dots li {
+  margin: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+}
+
+.slick-dots li button {
+  display: block;
+  width: 10px;
+  height: 4px;
+  padding: 0;
+  background: #d7d7d7; /* gray-300 */
+  border-radius: 9999px;
+  text-indent: -9999px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  cursor: pointer;
+}
+
+/* Active Pill Effect */
+.slick-dots li.slick-active button {
+  width: 24px;
+  background: #000000;
+}
+
+/* Hero Container Rounding */
+.slider-container {
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+/* Loyalty Ribbon Badge */
+.loyalty-badge {
+  position: absolute;
+  top: 0;
+  left: 15px;
+  background: linear-gradient(90deg, #32a9f3 0%, #001fe7 100%);
+  color: white;
+  padding: 5px 8px 12px;
+  font-size: 10px;
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+  z-index: 2;
+  min-height: 50px;
+}
+
+.loyalty-badge strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* Circle Level Badge */
+.level-badge {
+  position: absolute;
+  top: 40px;
+  left: 32px;
+  background: #eab308; /* Gold */
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 10px;
+  border: 2px solid white;
+  z-index: 3;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
